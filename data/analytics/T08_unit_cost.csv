@@ -1,0 +1,6 @@
+Metric,Value
+INR per vCPU-hour (VM SKUs),122.61
+INR per storage-hour (BLOB-HOT),159.6
+INR per vCPU-hour DB-SQL-2,308.84
+INR per vCPU-hour VM-STD-4,87.22
+INR per vCPU-hour VM-STD-8,90.85

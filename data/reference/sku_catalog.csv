@@ -1,0 +1,5 @@
+SKU,Service,vCPU
+VM-STD-4,Compute,4
+VM-STD-8,Compute,8
+BLOB-HOT,Storage,0
+DB-SQL-2,Database,2

@@ -1,0 +1,100 @@
+Ticket_ID,Account,Text,Severity,Self_Help_Solved
+t-1,ACCT-001,service down in region cannot connect mail a.b1@x.org or 9808285061,low,yes
+t-2, ACCT-008 ,request higher quota storage contact me at user2@corp.com,low,yes
+t-3,Acct-023,permission denied access role missing,Sev1,Y
+t-4, ACCT-040 ,cannot login password reset not working,critical,Y
+t-5,acct-016,permission denied access role missing mail a.b5@x.org or 9384804690,Sev2,no
+t-6, ACCT-004 ,unexpected cost spike on my invoice,P1,no
+t-7,Acct-019,service down in region cannot connect mail a.b7@x.org or 9892675782,Sev3,Y
+t-8,acct-033,service down in region cannot connect call 9840799059,P2,yes
+t-9,Acct-032,unexpected cost spike on my invoice contact me at user9@corp.com,P2,Y
+t-10,ACCT-002,service down in region cannot connect mail a.b10@x.org or 9869092757,Sev3,no
+t-11, ACCT-001 ,unexpected cost spike on my invoice mail a.b11@x.org or 9382185077,critical,no
+t-12, ACCT-008 ,outage database unavailable errors timeout mail a.b12@x.org or 9971372935,Sev2,Y
+t-13,ACCT-002,cannot login password reset not working contact me at user13@corp.com,critical,no
+t-14,acct-021,service down in region cannot connect,critical,no
+t-15,Acct-031,permission denied access role missing contact me at user15@corp.com,low,no
+t-16,acct-005,service down in region cannot connect call 9818689909,Sev3,no
+t-17,Acct-013,VM not reachable instance down call 9883498523,P2,no
+t-18, ACCT-019 ,cannot login password reset not working contact me at user18@corp.com,P2,no
+t-19, ACCT-007 ,permission denied access role missing mail a.b19@x.org or 9730031389,Sev3,yes
+t-20,Acct-004,VM not reachable instance down contact me at user20@corp.com,P1,yes
+t-21,ACCT-024,invoice shows wrong charge for compute call 9867038679,low,Y
+t-22,Acct-022,limit reached cannot launch more instances,Sev2,no
+t-23,Acct-025,outage database unavailable errors timeout call 9849695558,critical,yes
+t-24, ACCT-011 ,service down in region cannot connect mail a.b24@x.org or 9470542561,Sev2,yes
+t-25, ACCT-010 ,permission denied access role missing mail a.b25@x.org or 9913460224,P2,no
+t-26,acct-038,limit reached cannot launch more instances contact me at user26@corp.com,P2,no
+t-27,Acct-018,unexpected cost spike on my invoice call 9811824989,critical,Y
+t-28, ACCT-010 ,unexpected cost spike on my invoice call 9823341420,Sev3,Y
+t-29,ACCT-004,permission denied access role missing,critical,Y
+t-30, ACCT-025 ,bill too high this month refund needed call 9824386795,low,Y
+t-31,Acct-030,unexpected cost spike on my invoice,low,yes
+t-32,Acct-040,cannot login password reset not working contact me at user32@corp.com,Sev3,no
+t-33, ACCT-001 ,outage database unavailable errors timeout,Sev2,no
+t-34, ACCT-025 ,VM not reachable instance down,low,yes
+t-35, ACCT-003 ,cannot login password reset not working mail a.b35@x.org or 9133104765,P2,Y
+t-36,Acct-020,outage database unavailable errors timeout contact me at user36@corp.com,P2,Y
+t-37, ACCT-001 ,permission denied access role missing,Sev2,no
+t-38,acct-026,invoice shows wrong charge for compute mail a.b38@x.org or 9521780008,Sev2,yes
+t-39,acct-029,VM not reachable instance down,Sev2,yes
+t-40,Acct-017,service down in region cannot connect mail a.b40@x.org or 9578316129,Sev3,yes
+t-41,Acct-037,need quota increase for vcpu limit call 9832480930,P2,no
+t-42,acct-034,cannot login password reset not working contact me at user42@corp.com,P1,Y
+t-43,acct-019,permission denied access role missing call 9876000950,Sev1,yes
+t-44, ACCT-017 ,mfa locked out of console call 9836426125,Sev1,no
+t-45,acct-003,limit reached cannot launch more instances contact me at user45@corp.com,Sev2,no
+t-46,acct-006,limit reached cannot launch more instances call 9856410228,Sev1,no
+t-47,acct-003,VM not reachable instance down call 9890477351,Sev2,no
+t-48,Acct-026,VM not reachable instance down call 9818981131,Sev1,no
+t-49, ACCT-016 ,limit reached cannot launch more instances call 9878159749,Sev2,no
+t-50,ACCT-035,VM not reachable instance down contact me at user50@corp.com,P1,Y
+t-51,ACCT-010,service down in region cannot connect call 9862266381,P2,no
+t-52,Acct-006,limit reached cannot launch more instances,P1,Y
+t-53,acct-030,outage database unavailable errors timeout contact me at user53@corp.com,low,yes
+t-54,Acct-040,invoice shows wrong charge for compute call 9869004801,Sev2,no
+t-55, ACCT-020 ,cannot login password reset not working call 9828963624,P2,Y
+t-56,ACCT-028,limit reached cannot launch more instances,critical,yes
+t-57,Acct-007,service down in region cannot connect contact me at user57@corp.com,P1,no
+t-58,Acct-001,permission denied access role missing,Sev3,yes
+t-59,Acct-007,cannot login password reset not working contact me at user59@corp.com,P2,yes
+t-60,ACCT-025,need quota increase for vcpu limit,critical,no
+t-61,acct-002,permission denied access role missing,P2,yes
+t-62,Acct-025,invoice shows wrong charge for compute contact me at user62@corp.com,P2,no
+t-63,ACCT-001,cannot login password reset not working contact me at user63@corp.com,P1,no
+t-64,ACCT-009,cannot login password reset not working contact me at user64@corp.com,critical,Y
+t-65,acct-039,invoice shows wrong charge for compute contact me at user65@corp.com,Sev3,Y
+t-66,acct-037,outage database unavailable errors timeout mail a.b66@x.org or 9606410806,Sev2,yes
+t-67,Acct-023,need quota increase for vcpu limit contact me at user67@corp.com,Sev1,no
+t-68,Acct-028,bill too high this month refund needed mail a.b68@x.org or 9198415761,low,yes
+t-69, ACCT-022 ,service down in region cannot connect call 9891958638,Sev1,no
+t-70,Acct-038,outage database unavailable errors timeout contact me at user70@corp.com,P1,no
+t-71, ACCT-039 ,unexpected cost spike on my invoice,P1,Y
+t-72,acct-024,outage database unavailable errors timeout,P1,no
+t-73,Acct-031,bill too high this month refund needed mail a.b73@x.org or 9756927619,P1,yes
+t-74, ACCT-027 ,invoice shows wrong charge for compute call 9864294963,Sev3,no
+t-75,Acct-011,invoice shows wrong charge for compute contact me at user75@corp.com,Sev2,no
+t-76,ACCT-037,unexpected cost spike on my invoice,P2,Y
+t-77,ACCT-026,unexpected cost spike on my invoice,P2,Y
+t-78, ACCT-005 ,VM not reachable instance down,P2,Y
+t-79, ACCT-005 ,bill too high this month refund needed mail a.b79@x.org or 9319630755,P2,no
+t-80, ACCT-007 ,request higher quota storage contact me at user80@corp.com,low,yes
+t-81,Acct-023,outage database unavailable errors timeout contact me at user81@corp.com,Sev1,no
+t-82, ACCT-018 ,service down in region cannot connect,critical,Y
+t-83,Acct-006,limit reached cannot launch more instances call 9843187769,Sev2,yes
+t-84,ACCT-031,service down in region cannot connect contact me at user84@corp.com,Sev1,Y
+t-85,Acct-036,request higher quota storage mail a.b85@x.org or 9205253607,Sev1,no
+t-86,Acct-004,mfa locked out of console,P2,yes
+t-87, ACCT-025 ,permission denied access role missing mail a.b87@x.org or 9508906071,low,no
+t-88, ACCT-038 ,VM not reachable instance down call 9823520614,Sev3,Y
+t-89,ACCT-007,limit reached cannot launch more instances,P2,Y
+t-90,Acct-039,service down in region cannot connect,low,yes
+t-91,Acct-040,VM not reachable instance down call 9877140969,critical,yes
+t-92,Acct-001,permission denied access role missing call 9836175028,P2,no
+t-93,acct-032,limit reached cannot launch more instances mail a.b93@x.org or 9191174391,Sev1,Y
+t-94,acct-020,service down in region cannot connect mail a.b94@x.org or 9246601399,P1,no
+t-95,acct-023,service down in region cannot connect call 9819400008,Sev2,no
+t-96,acct-020,mfa locked out of console call 9819437044,Sev2,no
+t-97, ACCT-009 ,mfa locked out of console,Sev2,no
+t-98, ACCT-026 ,service down in region cannot connect contact me at user98@corp.com,critical,Y
+t-99,Acct-020,need quota increase for vcpu limit,low,no

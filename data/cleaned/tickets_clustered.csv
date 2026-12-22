@@ -1,0 +1,100 @@
+Ticket_ID,Account,Text,Severity,Self_Help_Solved,Cluster
+T-1,ACCT-001,service down in region cannot connect mail [EMAIL] or [PHONE],SEV3,True,3
+T-2,ACCT-008,request higher quota storage contact me at [EMAIL],SEV3,True,1
+T-3,ACCT-023,permission denied access role missing,SEV1,True,0
+T-4,ACCT-040,cannot login password reset not working,SEV1,True,2
+T-5,ACCT-016,permission denied access role missing mail [EMAIL] or [PHONE],SEV2,False,0
+T-6,ACCT-004,unexpected cost spike on my invoice,SEV1,False,1
+T-7,ACCT-019,service down in region cannot connect mail [EMAIL] or [PHONE],SEV3,True,3
+T-8,ACCT-033,service down in region cannot connect call [PHONE],SEV2,True,3
+T-9,ACCT-032,unexpected cost spike on my invoice contact me at [EMAIL],SEV2,True,1
+T-10,ACCT-002,service down in region cannot connect mail [EMAIL] or [PHONE],SEV3,False,3
+T-11,ACCT-001,unexpected cost spike on my invoice mail [EMAIL] or [PHONE],SEV1,False,1
+T-12,ACCT-008,outage database unavailable errors timeout mail [EMAIL] or [PHONE],SEV2,True,1
+T-13,ACCT-002,cannot login password reset not working contact me at [EMAIL],SEV1,False,2
+T-14,ACCT-021,service down in region cannot connect,SEV1,False,3
+T-15,ACCT-031,permission denied access role missing contact me at [EMAIL],SEV3,False,0
+T-16,ACCT-005,service down in region cannot connect call [PHONE],SEV3,False,3
+T-17,ACCT-013,VM not reachable instance down call [PHONE],SEV2,False,1
+T-18,ACCT-019,cannot login password reset not working contact me at [EMAIL],SEV2,False,2
+T-19,ACCT-007,permission denied access role missing mail [EMAIL] or [PHONE],SEV3,True,0
+T-20,ACCT-004,VM not reachable instance down contact me at [EMAIL],SEV1,True,1
+T-21,ACCT-024,invoice shows wrong charge for compute call [PHONE],SEV3,True,1
+T-22,ACCT-022,limit reached cannot launch more instances,SEV2,False,1
+T-23,ACCT-025,outage database unavailable errors timeout call [PHONE],SEV1,True,1
+T-24,ACCT-011,service down in region cannot connect mail [EMAIL] or [PHONE],SEV2,True,3
+T-25,ACCT-010,permission denied access role missing mail [EMAIL] or [PHONE],SEV2,False,0
+T-26,ACCT-038,limit reached cannot launch more instances contact me at [EMAIL],SEV2,False,1
+T-27,ACCT-018,unexpected cost spike on my invoice call [PHONE],SEV1,True,1
+T-28,ACCT-010,unexpected cost spike on my invoice call [PHONE],SEV3,True,1
+T-29,ACCT-004,permission denied access role missing,SEV1,True,0
+T-30,ACCT-025,bill too high this month refund needed call [PHONE],SEV3,True,1
+T-31,ACCT-030,unexpected cost spike on my invoice,SEV3,True,1
+T-32,ACCT-040,cannot login password reset not working contact me at [EMAIL],SEV3,False,2
+T-33,ACCT-001,outage database unavailable errors timeout,SEV2,False,1
+T-34,ACCT-025,VM not reachable instance down,SEV3,True,1
+T-35,ACCT-003,cannot login password reset not working mail [EMAIL] or [PHONE],SEV2,True,2
+T-36,ACCT-020,outage database unavailable errors timeout contact me at [EMAIL],SEV2,True,1
+T-37,ACCT-001,permission denied access role missing,SEV2,False,0
+T-38,ACCT-026,invoice shows wrong charge for compute mail [EMAIL] or [PHONE],SEV2,True,1
+T-39,ACCT-029,VM not reachable instance down,SEV2,True,1
+T-40,ACCT-017,service down in region cannot connect mail [EMAIL] or [PHONE],SEV3,True,3
+T-41,ACCT-037,need quota increase for vcpu limit call [PHONE],SEV2,False,1
+T-42,ACCT-034,cannot login password reset not working contact me at [EMAIL],SEV1,True,2
+T-43,ACCT-019,permission denied access role missing call [PHONE],SEV1,True,0
+T-44,ACCT-017,mfa locked out of console call [PHONE],SEV1,False,1
+T-45,ACCT-003,limit reached cannot launch more instances contact me at [EMAIL],SEV2,False,1
+T-46,ACCT-006,limit reached cannot launch more instances call [PHONE],SEV1,False,1
+T-47,ACCT-003,VM not reachable instance down call [PHONE],SEV2,False,1
+T-48,ACCT-026,VM not reachable instance down call [PHONE],SEV1,False,1
+T-49,ACCT-016,limit reached cannot launch more instances call [PHONE],SEV2,False,1
+T-50,ACCT-035,VM not reachable instance down contact me at [EMAIL],SEV1,True,1
+T-51,ACCT-010,service down in region cannot connect call [PHONE],SEV2,False,3
+T-52,ACCT-006,limit reached cannot launch more instances,SEV1,True,1
+T-53,ACCT-030,outage database unavailable errors timeout contact me at [EMAIL],SEV3,True,1
+T-54,ACCT-040,invoice shows wrong charge for compute call [PHONE],SEV2,False,1
+T-55,ACCT-020,cannot login password reset not working call [PHONE],SEV2,True,2
+T-56,ACCT-028,limit reached cannot launch more instances,SEV1,True,1
+T-57,ACCT-007,service down in region cannot connect contact me at [EMAIL],SEV1,False,3
+T-58,ACCT-001,permission denied access role missing,SEV3,True,0
+T-59,ACCT-007,cannot login password reset not working contact me at [EMAIL],SEV2,True,2
+T-60,ACCT-025,need quota increase for vcpu limit,SEV1,False,1
+T-61,ACCT-002,permission denied access role missing,SEV2,True,0
+T-62,ACCT-025,invoice shows wrong charge for compute contact me at [EMAIL],SEV2,False,1
+T-63,ACCT-001,cannot login password reset not working contact me at [EMAIL],SEV1,False,2
+T-64,ACCT-009,cannot login password reset not working contact me at [EMAIL],SEV1,True,2
+T-65,ACCT-039,invoice shows wrong charge for compute contact me at [EMAIL],SEV3,True,1
+T-66,ACCT-037,outage database unavailable errors timeout mail [EMAIL] or [PHONE],SEV2,True,1
+T-67,ACCT-023,need quota increase for vcpu limit contact me at [EMAIL],SEV1,False,1
+T-68,ACCT-028,bill too high this month refund needed mail [EMAIL] or [PHONE],SEV3,True,1
+T-69,ACCT-022,service down in region cannot connect call [PHONE],SEV1,False,3
+T-70,ACCT-038,outage database unavailable errors timeout contact me at [EMAIL],SEV1,False,1
+T-71,ACCT-039,unexpected cost spike on my invoice,SEV1,True,1
+T-72,ACCT-024,outage database unavailable errors timeout,SEV1,False,1
+T-73,ACCT-031,bill too high this month refund needed mail [EMAIL] or [PHONE],SEV1,True,1
+T-74,ACCT-027,invoice shows wrong charge for compute call [PHONE],SEV3,False,1
+T-75,ACCT-011,invoice shows wrong charge for compute contact me at [EMAIL],SEV2,False,1
+T-76,ACCT-037,unexpected cost spike on my invoice,SEV2,True,1
+T-77,ACCT-026,unexpected cost spike on my invoice,SEV2,True,1
+T-78,ACCT-005,VM not reachable instance down,SEV2,True,1
+T-79,ACCT-005,bill too high this month refund needed mail [EMAIL] or [PHONE],SEV2,False,1
+T-80,ACCT-007,request higher quota storage contact me at [EMAIL],SEV3,True,1
+T-81,ACCT-023,outage database unavailable errors timeout contact me at [EMAIL],SEV1,False,1
+T-82,ACCT-018,service down in region cannot connect,SEV1,True,3
+T-83,ACCT-006,limit reached cannot launch more instances call [PHONE],SEV2,True,1
+T-84,ACCT-031,service down in region cannot connect contact me at [EMAIL],SEV1,True,3
+T-85,ACCT-036,request higher quota storage mail [EMAIL] or [PHONE],SEV1,False,1
+T-86,ACCT-004,mfa locked out of console,SEV2,True,1
+T-87,ACCT-025,permission denied access role missing mail [EMAIL] or [PHONE],SEV3,False,0
+T-88,ACCT-038,VM not reachable instance down call [PHONE],SEV3,True,1
+T-89,ACCT-007,limit reached cannot launch more instances,SEV2,True,1
+T-90,ACCT-039,service down in region cannot connect,SEV3,True,3
+T-91,ACCT-040,VM not reachable instance down call [PHONE],SEV1,True,1
+T-92,ACCT-001,permission denied access role missing call [PHONE],SEV2,False,0
+T-93,ACCT-032,limit reached cannot launch more instances mail [EMAIL] or [PHONE],SEV1,True,1
+T-94,ACCT-020,service down in region cannot connect mail [EMAIL] or [PHONE],SEV1,False,3
+T-95,ACCT-023,service down in region cannot connect call [PHONE],SEV2,False,3
+T-96,ACCT-020,mfa locked out of console call [PHONE],SEV2,False,1
+T-97,ACCT-009,mfa locked out of console,SEV2,False,1
+T-98,ACCT-026,service down in region cannot connect contact me at [EMAIL],SEV1,True,3
+T-99,ACCT-020,need quota increase for vcpu limit,SEV3,False,1

@@ -1,0 +1,12 @@
+check,passed
+account format ^ACCT-\d{3}$,True
+no missing timestamps,True
+timestamps are UTC,True
+all SKUs in catalog,True
+usage >= 0,True
+cost not null and >= 0,True
+regions standard,True
+"no duplicates (Account, TS, SKU)",True
+one price per row,True
+"env tag in {prod,staging,dev}",True
+purchase option in 3 allowed values,True

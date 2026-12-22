@@ -1,0 +1,10 @@
+Region,Service,kWh,kgCO2
+ap-south-1,Compute,772.0,548.12
+ap-south-1,Database,131.57,93.42
+ap-south-1,Storage,19.23,13.65
+eu-west-1,Compute,707.8,198.18
+eu-west-1,Database,122.25,34.23
+eu-west-1,Storage,18.17,5.09
+us-east-1,Compute,687.61,261.29
+us-east-1,Database,130.21,49.48
+us-east-1,Storage,19.75,7.5
